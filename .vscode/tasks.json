@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Create Flutter project: glow_face",
+			"type": "shell",
+			"command": "flutter create glow_face",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
